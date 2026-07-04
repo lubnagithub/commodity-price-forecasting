@@ -3,5 +3,4 @@ __pycache__/
 *.pyc
 data/*.csv
 models/*.joblib
-results/*.png
 .DS_Store
